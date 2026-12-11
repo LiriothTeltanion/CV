@@ -1,0 +1,54 @@
+# Application-ready CVs
+
+Version 1.3.0 · 2026-12-11 · Kevin Cusnir.
+
+Four concise, one-page application documents complement the detailed background
+in the root Markdown CVs. They keep projects separate from employment and retain
+Developers Institute coursework as in progress.
+
+| Purpose | PDF | Editable Markdown |
+|---|---|---|
+| Junior development / software QA · English | [English PDF](pdf/kevin-cusnir-en.pdf) | [English source](markdown/kevin-cusnir-en.md) |
+| Desarrollo junior / QA · Español | [PDF español](pdf/kevin-cusnir-es.pdf) | [Fuente en español](markdown/kevin-cusnir-es.md) |
+| פיתוח ג׳וניור / QA · עברית | [PDF בעברית](pdf/kevin-cusnir-he.pdf) | [מקור בעברית](markdown/kevin-cusnir-he.md) |
+| Technical support / customer service · Spanish | [Support PDF](pdf/kevin-cusnir-support-es.pdf) | [Support source](markdown/kevin-cusnir-support-es.md) |
+
+`resume-data.json` is the editable content source. Employment year ranges and
+project identities are shared across translations. HTML in `html/` preserves the
+single-column print layout and Hebrew RTL; PDFs contain selectable text,
+document tags and clickable portfolio/source links.
+
+## Evidence boundaries
+
+- Experience comes from Kevin's existing public CV self-reports, including the
+  three PDFs linked by his online portfolio on 2026-12-11. It is not independent
+  employer verification. No employer, date, qualification or paid software role
+  was invented for this pack.
+- The root CVs retain their earlier detailed background, including Yarin
+  operational work. The concise documents select the repair/service experience
+  already present in the public portfolio PDFs: independent repair, TecnoJP,
+  Isrotel and Matan Nursing Services. The different selections do not replace or
+  erase the longer record.
+- Ivrit Sheli's accessibility change links to its review branch. It is not
+  presented as a production deployment, and no OAuth or pilot acceptance claim
+  is introduced.
+- Skills and project descriptions are supported by the linked public sources;
+  passing project tests does not by itself certify personal fluency or seniority.
+
+## Render and verify
+
+`tools/build_applications.cjs` renders Markdown, self-contained HTML and tagged
+PDFs with local Playwright/Chromium. Set `PLAYWRIGHT_MODULE` and `CHROME_PATH`
+when the local installation differs. No remote assets are required for printing.
+
+```powershell
+node tools/build_applications.cjs
+python tools/verify_cv.py
+python tools/verify_applications.py
+git diff --check
+```
+
+After regenerating, render every PDF page and review it. Confirm page count,
+text extraction, Hebrew direction and link annotations before committing the
+new manifest. The offline check validates shared facts and reviewed bytes; it
+does not promise compatibility with every ATS or replace visual review.

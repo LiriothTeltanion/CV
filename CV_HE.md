@@ -4,6 +4,8 @@
 
 # קווין קוסניר — קורות חיים
 
+> להגשת מועמדות, השתמשו ב[קובץ PDF בן עמוד אחד לפיתוח ג׳וניור / QA](applications/pdf/kevin-cusnir-he.pdf) או ב[מקור הניתן לעריכה](applications/markdown/kevin-cusnir-he.md). זמין גם [CV נפרד בספרדית לתמיכה טכנית](applications/pdf/kevin-cusnir-support-es.pdf). המסמך המפורט הזה שומר את העדויות המתוארכות של הפרויקטים.
+
 **מפתח Frontend ו-Full-Stack ג׳וניור · טכנולוג יצירתי**
 
 באר שבע, ישראל  

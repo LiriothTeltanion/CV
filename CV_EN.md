@@ -4,6 +4,8 @@
 
 # Kevin Cusnir — Curriculum Vitae
 
+> For applications, use the [one-page junior development / software QA PDF](applications/pdf/kevin-cusnir-en.pdf) or its [editable source](applications/markdown/kevin-cusnir-en.md). A separate [Spanish technical-support CV](applications/pdf/kevin-cusnir-support-es.pdf) is also available. This detailed background preserves its dated project evidence.
+
 **Junior Frontend & Full-Stack Developer · Creative Technologist**
 
 Beersheba, Israel  
