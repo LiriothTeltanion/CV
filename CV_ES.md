@@ -4,6 +4,8 @@
 
 # Kevin Cusnir — Currículum Vitae
 
+> Para postular, usa el [PDF de una página de desarrollo junior / QA](applications/pdf/kevin-cusnir-es.pdf) o su [fuente editable](applications/markdown/kevin-cusnir-es.md). También tienes un [CV específico de soporte técnico](applications/pdf/kevin-cusnir-support-es.pdf). Este documento detallado conserva la evidencia fechada de los proyectos.
+
 **Desarrollador Frontend y Full-Stack Junior · Tecnólogo creativo**
 
 Beersheba, Israel  

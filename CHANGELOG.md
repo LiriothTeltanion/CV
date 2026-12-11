@@ -2,6 +2,24 @@
 
 All notable changes to Kevin Cusnir's multilingual CV are recorded here.
 
+## 1.3.0 — 2026-12-11
+
+### Added
+
+- One-page English, Spanish and Hebrew application CVs for junior development
+  and software QA, plus a distinct Spanish technical-support/customer-service CV.
+- Editable shared content, Markdown and self-contained print HTML; tagged PDFs
+  with selectable text, Hebrew RTL and clickable portfolio/source links.
+- An offline parity and reviewed-PDF integrity check, verified locally. The
+  existing CI continues to check the detailed root CVs; extending the workflow
+  requires separate repository workflow authorization.
+
+### Changed
+
+- The application summary foregrounds defect reproduction, automated tests,
+  keyboard accessibility and practical repair experience without claiming
+  salaried software employment or completed education.
+
 ## 1.2.1 — 2026-12-11
 
 ### Added
