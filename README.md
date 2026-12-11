@@ -6,6 +6,8 @@
 
 This repository is the canonical home for Kevin Cusnir's recruiter-facing CV in three languages.
 
+[🌐 Explore Kevin's online portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/)
+
 - [🇬🇧 English CV](./CV_EN.md)
 - [🇪🇸 Currículum en español](./CV_ES.md)
 - [🇮🇱 קורות חיים בעברית](./CV_HE.md)
@@ -50,6 +52,6 @@ The verifier checks identity, contact links, multilingual project parity, versio
 
 Built with AI-assisted tooling; I reviewed, tested and can explain every change.
 
-**CV system version:** `1.2.0` · **Creative signature:** KC ✦ LT
+**CV system version:** `1.2.1` · **Creative signature:** KC ✦ LT
 
 > Christopher's CV is maintained separately in the `ChristopherRodriguezCVOnline` repository.

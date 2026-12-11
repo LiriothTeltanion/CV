@@ -11,6 +11,8 @@
 GitHub: [LiriothTeltanion](https://github.com/LiriothTeltanion)  
 LinkedIn: [Kevin Cusnir](https://www.linkedin.com/in/kevin-cusnir-883173b4/)
 
+תיק עבודות: [Kevin Cusnir](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/)
+
 ## תקציר מקצועי
 
 מפתח Frontend ו-Full-Stack ג׳וניור שבונה מוצרים ב-React, TypeScript, Python ו-SQL, עם חוויית משתמש נגישה ורב־לשונית, שקיפות בנתונים ואוטומציה מעשית. עבודתי כוללת אנליטיקת מוזיקה בגישת local-first, פלטפורמת למידה פרוסה עם PostgreSQL ותוכנה שולחנית שנבדקה אוטומטית. **Lirioth Teltanion** היא הזהות היצירתית שלי לפרויקטים שמחברים הנדסה, מוזיקה, סיפור חזותי וממשקים ניסיוניים.
