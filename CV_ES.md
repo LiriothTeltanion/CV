@@ -11,6 +11,8 @@ Correo: [kevincusnir@gmail.com](mailto:kevincusnir@gmail.com)
 GitHub: [LiriothTeltanion](https://github.com/LiriothTeltanion)  
 LinkedIn: [Kevin Cusnir](https://www.linkedin.com/in/kevin-cusnir-883173b4/)
 
+Portfolio: [Kevin Cusnir](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/)
+
 ## Perfil profesional
 
 Desarrollador frontend y full-stack junior que crea productos con React, TypeScript, Python y SQL, con UX accesible y multilingüe, honestidad en los datos y automatización práctica. Mi trabajo incluye analítica musical local-first, una plataforma educativa desplegada con PostgreSQL y software de escritorio probado. **Lirioth Teltanion** es mi identidad creativa para proyectos que conectan ingeniería, música, narrativa visual e interfaces experimentales.

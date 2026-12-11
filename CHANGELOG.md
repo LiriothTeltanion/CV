@@ -2,6 +2,13 @@
 
 All notable changes to Kevin Cusnir's multilingual CV are recorded here.
 
+## 1.2.1 — 2026-12-11
+
+### Added
+
+- Link the stable online portfolio from the CV overview and all three language versions.
+- Keep standalone CV documents and project demonstrations available at their existing addresses.
+
 ## 1.2.0 — 2026-09-13
 
 ### Fixed

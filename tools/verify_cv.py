@@ -13,6 +13,7 @@ CV_FILES = {
     "he": ROOT / "CV_HE.md",
 }
 REQUIRED_COMMON = (
+    "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/",
     "Kevin Cusnir",
     "Lirioth Teltanion",
     "kevincusnir@gmail.com",
