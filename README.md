@@ -30,6 +30,35 @@ animation, external dependencies or remotely hosted assets. The upload-ready
 repository social card is available at
 [`assets/social/cv-social-preview.png`](./assets/social/cv-social-preview.png).
 
+## Online portfolio
+
+The [online portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/)
+is Kevin's landing page for recruiters. It is available in
+[Spanish](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/),
+[English](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/) and
+[Hebrew](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/) (right to
+left), with a dark and a light theme. It presents eight applications (five
+projects with public source code and three Windows tools), a 27-second reel,
+his experience and contact links, and offers the CVs as PDF downloads.
+
+The page was built with OpenAI Codex and is hosted on ChatGPT Sites, so its
+source is not part of this repository. This repository holds the CVs it links to.
+
+| English · light theme                                                                                                                                         | Spanish · dark theme                                                                                                                        |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| <img src="./assets/screenshots/portfolio-2026-12-16/desktop-en-light-hero.jpg" alt="Online portfolio hero in English and the light theme: name, one-line story, View projects and Download CV buttons, and an Ivrit Sheli preview" /> | <img src="./assets/screenshots/portfolio-2026-12-16/desktop-es-dark-hero.jpg" alt="The same hero in Spanish and the dark theme" /> |
+| **Applications · English**                                                                                                                                    | **Hebrew · right to left**                                                                                                                  |
+| <img src="./assets/screenshots/portfolio-2026-12-16/desktop-en-light-applications.jpg" alt="Applications section with platform filters, a search box and the Nova Music Lab, Ivrit Sheli and NovaFit tabs" /> | <img src="./assets/screenshots/portfolio-2026-12-16/desktop-he-light-hero.jpg" alt="Hebrew version of the hero with the layout mirrored from right to left" /> |
+
+<p align="center"><img src="./assets/screenshots/portfolio-2026-12-16/mobile-es-dark-hero.jpg" width="260" alt="Spanish mobile view in the dark theme with the language, sound and theme controls and the project preview tabs" /></p>
+
+Captured from the live site on 2026-12-16 in a cloud Chromium browser at 1280 px
+and 500 px wide, with the browser scrollbars cropped.
+
+> **Known issue (observed 2026-12-16):** the live page shows a horizontal
+> scrollbar at both widths, so some element is wider than the viewport. The fix
+> belongs in the page source, outside this repository.
+
 ## Recruiter overview
 
 Kevin is a junior frontend and full-stack developer in Beersheba who builds React, TypeScript, Python and SQL products with accessible multilingual UX, transparent technical evidence and practical automation.
@@ -39,7 +68,7 @@ His current portfolio demonstrates:
 - 🎧 **Nova Music Lab** — a live local-first React and TypeScript music-data product;
 - 🇮🇱 **Ivrit Sheli 2.13.0** — a React, FastAPI and PostgreSQL product with a documented 1,530-test local baseline, native Hebrew RTL UX and a private-pilot staging deployment, not production;
 - 💙 **NovaFit 4.2.0** — a tested Python, Tkinter and SQLite desktop product;
-- 🤝 **Christopher Rodríguez Portfolio** — accessible bilingual client/collaboration work;
+- 🤝 **Christopher Rodríguez Portfolio 1.4.0** — accessible bilingual client/collaboration work, live on GitHub Pages with a goal-based program finder and four online bootcamps;
 - 🌍 professional communication in Spanish, English and Hebrew.
 
 ## Identity and verification
