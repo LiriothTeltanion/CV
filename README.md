@@ -32,10 +32,12 @@ repository social card is available at
 
 ## Online portfolio
 
-<a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banners/portfolio-banner-static.svg" />
-  <img src="./assets/banners/portfolio-banner-animated.svg" width="100%" alt="Open Kevin's online portfolio: applications, a 27-second reel and CVs in Spanish, English and Hebrew, built with OpenAI Codex" />
-</picture></a>
+<a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banners/portfolio-banner-static.svg" />
+    <img src="./assets/banners/portfolio-banner-animated.svg" width="100%" alt="Open Kevin's online portfolio: applications, a 27-second reel and CVs in Spanish, English and Hebrew, built with OpenAI Codex" />
+  </picture>
+</a>
 
 The [online portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/)
 is Kevin's landing page for recruiters. It is available in
