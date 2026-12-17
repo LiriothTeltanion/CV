@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Kevin Cusnir · Online portfolio</title>
+  <desc id="d">Banner for Kevin Cusnir's online portfolio in Spanish, English and Hebrew: applications, a 27-second reel and CVs, built with OpenAI Codex.</desc>
+  <style>
+    .trace { stroke-dasharray: 14 10; animation: flow 3.2s linear infinite; }
+    .glow { animation: pulse 4s ease-in-out infinite; transform-origin: 975px 150px; }
+    .spark { animation: twinkle 2.8s ease-in-out infinite; }
+    .spark.b { animation-delay: .9s; } .spark.c { animation-delay: 1.8s; }
+    .shine { animation: sweep 5s ease-in-out infinite; }
+    @keyframes flow { to { stroke-dashoffset: -96; } }
+    @keyframes pulse { 0%, 100% { opacity: .45; transform: scale(.96); } 50% { opacity: .95; transform: scale(1.04); } }
+    @keyframes twinkle { 0%, 100% { opacity: .15; } 50% { opacity: 1; } }
+    @keyframes sweep { 0% { transform: translateX(-260px); } 55%, 100% { transform: translateX(260px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .trace, .glow, .spark, .shine { animation: none; }
+      .shine { display: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1224"/><stop offset=".55" stop-color="#11284a"/><stop offset="1" stop-color="#1c1840"/>
+    </linearGradient>
+    <linearGradient id="gem" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bff1ff"/><stop offset=".5" stop-color="#46b9ef"/><stop offset="1" stop-color="#1f5fbf"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#5fd0ff" stop-opacity=".55"/><stop offset="1" stop-color="#5fd0ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="pill"><rect x="64" y="208" width="252" height="52" rx="10"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="1198" height="298" rx="22" fill="url(#bg)" stroke="#2b4670" stroke-width="2"/>
+  <g fill="none" stroke="#f3b187" stroke-width="2.5" stroke-linecap="round" opacity=".85">
+    <path class="trace" d="M640 40 H760 L800 80 H880"/>
+    <path class="trace" d="M640 260 H740 L780 220 H880"/>
+    <path class="trace" d="M1080 70 H1150"/>
+    <path class="trace" d="M1070 230 H1150"/>
+  </g>
+  <g fill="#f3b187"><circle cx="640" cy="40" r="5"/><circle cx="640" cy="260" r="5"/><circle cx="1150" cy="70" r="5"/><circle cx="1150" cy="230" r="5"/></g>
+  <circle class="glow" cx="975" cy="150" r="120" fill="url(#halo)"/>
+  <g transform="translate(975 150)">
+    <path d="M0 -96 L62 -30 L40 70 L0 100 L-40 70 L-62 -30 Z" fill="url(#gem)" stroke="#e8fbff" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M0 -96 L-22 -30 L0 100 M0 -96 L22 -30 L0 100 M-62 -30 H62 M-40 70 L0 30 L40 70 M-22 -30 L0 30 L22 -30" fill="none" stroke="#e8fbff" stroke-opacity=".6" stroke-width="1.5"/>
+  </g>
+  <path class="spark a" d="M880 111 L882 116 L887 118 L882 120 L880 125 L878 120 L873 118 L878 116 Z" fill="#dff6ff"/>
+  <path class="spark b" d="M1080 105 L1082 110 L1087 112 L1082 114 L1080 119 L1078 114 L1073 112 L1078 110 Z" fill="#dff6ff"/>
+  <path class="spark c" d="M1040 229 L1042 234 L1047 236 L1042 238 L1040 243 L1038 238 L1033 236 L1038 234 Z" fill="#dff6ff"/>
+  <text x="64" y="76" fill="#7fd6ff" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="3">ONLINE PORTFOLIO · ES · EN · HE</text>
+  <text x="62" y="140" fill="#ffffff" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="58" font-weight="700">Kevin Cusnir</text>
+  <text x="64" y="182" fill="#c9d7ee" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21">Applications, a 27-second reel and CVs · built with OpenAI Codex</text>
+  <rect x="64" y="208" width="252" height="52" rx="10" fill="#f3b187"/>
+    <g clip-path="url(#pill)"><rect class="shine" x="64" y="208" width="60" height="52" fill="url(#shine)"/></g>
+  <text x="190" y="242" fill="#1a1230" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Open the portfolio →</text>
+</svg>

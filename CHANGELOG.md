@@ -9,6 +9,12 @@ All notable changes to Kevin Cusnir's multilingual CV are recorded here.
 - An "Online portfolio" section in the README with five screenshots of the live
   portfolio (English, Spanish and Hebrew; light and dark; desktop and mobile),
   stored in `assets/screenshots/portfolio-2026-12-16/`.
+- A linked banner at the top of the online portfolio section, animated with a
+  static reduced-motion fallback (`assets/banners/`).
+- A six-slide tour GIF of the portfolio with a reduced-motion still, and an
+  "Inside the portfolio" table with three 2026-12-17 captures: the 3D crystal
+  tab, the Crystal Signal 3D studio and the desktop software section, stored in
+  `assets/screenshots/portfolio-2026-12-17/`.
 
 ### Changed
 
