@@ -9,6 +9,8 @@ Spanish and Hebrew.
   repository social card.
 - `social/cv-social-preview.png` — upload-ready 1280 × 640 PNG generated from
   the SVG source.
+- `screenshots/portfolio-<date>/` — dated captures of the live online portfolio
+  used in the repository README. They show only public content.
 
 The visuals contain only public, verified identity and positioning. They use no
 external fonts, scripts, animation, tracking or remotely hosted assets.

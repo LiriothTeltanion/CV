@@ -2,6 +2,24 @@
 
 All notable changes to Kevin Cusnir's multilingual CV are recorded here.
 
+## Unreleased
+
+### Added
+
+- An "Online portfolio" section in the README with five screenshots of the live
+  portfolio (English, Spanish and Hebrew; light and dark; desktop and mobile),
+  stored in `assets/screenshots/portfolio-2026-12-16/`.
+
+### Changed
+
+- The recruiter overview names Christopher Rodríguez Portfolio 1.4.0, its live
+  GitHub Pages site and its program finder.
+
+### Known issue
+
+- The live portfolio shows a horizontal scrollbar at 500 px and 1280 px widths
+  (observed 2026-12-16). Its source is outside this repository.
+
 ## 1.3.0 — 2026-12-11
 
 ### Added
