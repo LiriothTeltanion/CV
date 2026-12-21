@@ -18,6 +18,18 @@ project identities are shared across translations. HTML in `html/` preserves the
 single-column print layout and Hebrew RTL; PDFs contain selectable text,
 document tags and clickable portfolio/source links.
 
+## Project previews
+
+These excerpts show how the same projects read in each public HTML edition on 21 December 2026. Open a preview for the corresponding PDF.
+
+| Development and QA · English | Development and QA · Hebrew |
+| --- | --- |
+| [![English project descriptions with links to the source and the merged change](../assets/screenshots/applications-2026-12-21/projects-en.jpg)](pdf/kevin-cusnir-en.pdf) | [![Hebrew project descriptions laid out from right to left](../assets/screenshots/applications-2026-12-21/projects-he.jpg)](pdf/kevin-cusnir-he.pdf) |
+
+| Development and QA · Spanish | Technical support · Spanish |
+| --- | --- |
+| [![Spanish project descriptions with a keyboard navigation example](../assets/screenshots/applications-2026-12-21/projects-es.jpg)](pdf/kevin-cusnir-es.pdf) | [![Spanish support examples covering a hard-to-see button and backup checks](../assets/screenshots/applications-2026-12-21/projects-support-es.jpg)](pdf/kevin-cusnir-support-es.pdf) |
+
 ## Evidence boundaries
 
 - Experience comes from Kevin's existing public CV self-reports, including the
