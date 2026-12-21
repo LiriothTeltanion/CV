@@ -18,9 +18,9 @@ Junior React, TypeScript and Python developer with hands-on computer repair expe
 
 ### Ivrit Sheli
 
-Trilingual Hebrew-learning app with React/TypeScript, a FastAPI API and native Hebrew RTL. Prepared a dark-mode replay-button contrast fix and localized page titles, checked with a keyboard; the change is available on a review branch.
+Trilingual Hebrew-learning app built with React, TypeScript and FastAPI, with right-to-left Hebrew support. Improved replay button contrast in dark mode, localized page titles and checked keyboard navigation.
 
-[Source](https://github.com/LiriothTeltanion/IvritSheli) | [Review branch](https://github.com/LiriothTeltanion/IvritSheli/pull/117)
+[Source](https://github.com/LiriothTeltanion/IvritSheli) | [Merged change](https://github.com/LiriothTeltanion/IvritSheli/pull/117)
 
 ### Nova Music Lab
 

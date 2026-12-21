@@ -18,9 +18,9 @@ Experiencia práctica en diagnóstico y reparación de computadoras, junto con a
 
 ### Ivrit Sheli
 
-Aplicación propia de aprendizaje de hebreo. Caso preparado de una incidencia visual: botón de repetición difícil de ver, mejora de contraste y comprobación con teclado; el cambio está en una rama en revisión.
+En mi aplicación para aprender hebreo, el botón de repetición era difícil de ver en modo oscuro. Mejoré el contraste y comprobé que se pudiera usar con el teclado.
 
-[Código](https://github.com/LiriothTeltanion/IvritSheli) | [Rama en revisión](https://github.com/LiriothTeltanion/IvritSheli/pull/117)
+[Código](https://github.com/LiriothTeltanion/IvritSheli) | [Cambio integrado](https://github.com/LiriothTeltanion/IvritSheli/pull/117)
 
 ### NovaFit
 
