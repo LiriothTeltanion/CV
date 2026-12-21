@@ -18,9 +18,9 @@
 
 ### Ivrit Sheli
 
-יישום תלת־לשוני ללימוד עברית, עם React/TypeScript, ממשק FastAPI ועברית RTL. הכנתי שיפור לניגודיות כפתור ההפעלה החוזרת במצב כהה ולכותרות העמוד לפי שפה, שנבדק באמצעות מקלדת; השינוי זמין בענף בבדיקה.
+יישום תלת־לשוני ללימוד עברית עם React, TypeScript ו־FastAPI ותמיכה בכתיבה מימין לשמאל. שיפרתי את הניגודיות של כפתור ההפעלה החוזרת במצב כהה, התאמתי את כותרות הדפים לשפה ובדקתי ניווט במקלדת.
 
-[קוד מקור](https://github.com/LiriothTeltanion/IvritSheli) | [ענף בבדיקה](https://github.com/LiriothTeltanion/IvritSheli/pull/117)
+[קוד מקור](https://github.com/LiriothTeltanion/IvritSheli) | [שינוי שמוזג](https://github.com/LiriothTeltanion/IvritSheli/pull/117)
 
 ### Nova Music Lab
 

@@ -1,6 +1,6 @@
 # Application-ready CVs
 
-Version 1.3.0 · 2026-12-11 · Kevin Cusnir.
+Version 1.3.0 · Updated 2026-12-21 · Kevin Cusnir.
 
 Four concise, one-page application documents complement the detailed background
 in the root Markdown CVs. They keep projects separate from employment and retain
@@ -29,9 +29,10 @@ document tags and clickable portfolio/source links.
   already present in the public portfolio PDFs: independent repair, TecnoJP,
   Isrotel and Matan Nursing Services. The different selections do not replace or
   erase the longer record.
-- Ivrit Sheli's accessibility change links to its review branch. It is not
-  presented as a production deployment, and no OAuth or pilot acceptance claim
-  is introduced.
+- [Ivrit Sheli pull request #117](https://github.com/LiriothTeltanion/IvritSheli/pull/117)
+  merged into the main branch on 2026-12-18. It improved replay button contrast
+  in dark mode and localized page titles. The merge confirms the code change.
+  Deployment, OAuth and pilot acceptance require separate verification.
 - Skills and project descriptions are supported by the linked public sources;
   passing project tests does not by itself certify personal fluency or seniority.
 

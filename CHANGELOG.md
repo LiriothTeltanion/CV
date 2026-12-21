@@ -18,6 +18,9 @@ All notable changes to Kevin Cusnir's multilingual CV are recorded here.
 
 ### Changed
 
+- 2026-12-21 · Updated all four application CVs to link the merged
+  [Ivrit Sheli accessibility fix](https://github.com/LiriothTeltanion/IvritSheli/pull/117).
+
 - The recruiter overview names Christopher Rodríguez Portfolio 1.4.0, its live
   GitHub Pages site and its program finder.
 

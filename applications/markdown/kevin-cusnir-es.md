@@ -18,9 +18,9 @@ Desarrollador junior de React, TypeScript y Python, con experiencia práctica re
 
 ### Ivrit Sheli
 
-Aplicación trilingüe de hebreo con React/TypeScript, API FastAPI y lectura RTL. Preparé una mejora de contraste del botón de repetición en modo oscuro y títulos por idioma, comprobada con teclado; el cambio está en una rama en revisión.
+Aplicación trilingüe para aprender hebreo con React, TypeScript, FastAPI y lectura de derecha a izquierda. Mejoré el contraste del botón de repetición en modo oscuro, adapté los títulos al idioma y comprobé la navegación con teclado.
 
-[Código](https://github.com/LiriothTeltanion/IvritSheli) | [Rama en revisión](https://github.com/LiriothTeltanion/IvritSheli/pull/117)
+[Código](https://github.com/LiriothTeltanion/IvritSheli) | [Cambio integrado](https://github.com/LiriothTeltanion/IvritSheli/pull/117)
 
 ### Nova Music Lab
 
