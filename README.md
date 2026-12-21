@@ -30,6 +30,14 @@ without animation, external dependencies or remotely hosted assets. The upload-r
 repository social card is available at
 [`assets/social/cv-social-preview.png`](./assets/social/cv-social-preview.png).
 
+### Projects on the one-page CV
+
+[![English CV excerpt with the merged Ivrit Sheli change, Nova Music Lab and NovaFit](./assets/screenshots/applications-2026-12-21/projects-en.jpg)](applications/pdf/kevin-cusnir-en.pdf)
+
+[Español](./assets/screenshots/applications-2026-12-21/projects-es.jpg) · [עברית](./assets/screenshots/applications-2026-12-21/projects-he.jpg) · [Soporte técnico](./assets/screenshots/applications-2026-12-21/projects-support-es.jpg)
+
+Captured from the public HTML editions on 21 December 2026. [Compare the four project sections](applications/README.md#project-previews) or open the PDF above for the complete CV.
+
 ## Online portfolio
 
 <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/">
