@@ -4,6 +4,13 @@
 
 # 📄 Kevin Cusnir — Multilingual Professional CV
 
+[![CI](https://img.shields.io/github/actions/workflow/status/LiriothTeltanion/CV/verify-cv.yml?branch=main&label=CI&logo=githubactions&logoColor=white)](https://github.com/LiriothTeltanion/CV/actions/workflows/verify-cv.yml)
+[![Download the CV](https://img.shields.io/badge/CV-download%20PDF-0e7490?logo=readthedocs&logoColor=white)](applications/pdf/kevin-cusnir-en.pdf)
+[![Live](https://img.shields.io/badge/live-portfolio-0e7490?logo=googlechrome&logoColor=white)](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/)
+[![Repository size](https://img.shields.io/github/repo-size/LiriothTeltanion/CV?label=repo%20size&logo=github&color=7c3aed)](https://github.com/LiriothTeltanion/CV)
+[![Last commit](https://img.shields.io/github/last-commit/LiriothTeltanion/CV?logo=git&logoColor=white&color=ea580c)](https://github.com/LiriothTeltanion/CV/commits/main)
+![Languages](https://img.shields.io/badge/languages-EN%20%C2%B7%20ES%20%C2%B7%20HE-be185d?logo=googletranslate&logoColor=white)
+
 This repository is the canonical home for Kevin Cusnir's recruiter-facing CV in three languages.
 
 ## Ready to apply
