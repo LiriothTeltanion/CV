@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/cv-banner.svg" width="100%" alt="Kevin Cusnir multilingual professional CV banner with the Lirioth Teltanion creative identity and KC star LT signature" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/cv-banner.svg">
+    <img src="./assets/cv-banner-animated.svg" width="100%" alt="Kevin Cusnir multilingual professional CV banner with the Lirioth Teltanion creative identity and KC star LT signature" />
+  </picture>
 </p>
 
 # Kevin Cusnir — Curriculum Vitae

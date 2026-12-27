@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/cv-banner.svg" width="100%" alt="באנר מקצועי רב־לשוני לקורות החיים של קווין קוסניר, עם הזהות היצירתית Lirioth Teltanion והחתימה KC כוכב LT" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/cv-banner.svg">
+    <img src="./assets/cv-banner-animated.svg" width="100%" alt="באנר מקצועי רב־לשוני לקורות החיים של קווין קוסניר, עם הזהות היצירתית Lirioth Teltanion והחתימה KC כוכב LT" />
+  </picture>
 </p>
 
 # קווין קוסניר — קורות חיים

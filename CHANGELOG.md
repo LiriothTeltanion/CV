@@ -7,6 +7,7 @@ All notable changes to Kevin Cusnir's multilingual CV are recorded here.
 - 2026-12-21 09:27 Asia/Jerusalem · Show the [four project excerpts](applications/README.md#project-previews) beside the existing application files. The CV sources and PDFs are unchanged.
 ### Added
 
+- 2026-12-27 · An animated CV banner with the static one as its reduced-motion fallback.
 - An "Online portfolio" section in the README with five screenshots of the live
   portfolio (English, Spanish and Hebrew; light and dark; desktop and mobile),
   stored in `assets/screenshots/portfolio-2026-12-16/`.
