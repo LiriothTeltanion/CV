@@ -3,8 +3,9 @@
 The CV uses one restrained, recruiter-first visual system across English,
 Spanish and Hebrew.
 
-- `cv-banner.svg` — static, accessible banner shared by the repository README
-  and all three CV documents.
+- `cv-banner-animated.svg` and `cv-banner.svg` — accessible banner shared by the
+  repository README and all three CV documents. The static version is the
+  reduced-motion fallback.
 - `social/cv-social-preview.svg` — editable 1280 × 640 source for the
   repository social card.
 - `social/cv-social-preview.png` — upload-ready 1280 × 640 PNG generated from
@@ -19,9 +20,9 @@ Spanish and Hebrew.
   the portfolio, with `portfolio-tour-still.jpg` as its reduced-motion still.
 
 The visuals contain only public, verified identity and positioning. They use no
-external fonts, scripts, tracking or remotely hosted assets. The CV banner and
-the social card never animate; only the portfolio banner and tour do, and both
-have a still version for visitors who prefer reduced motion.
+external fonts, scripts, tracking or remotely hosted assets. The social
+card never animates. The CV banner, the portfolio banner and the tour do, and
+each has a still version for visitors who prefer reduced motion.
 
 To rebuild the PNG on Windows with Microsoft Edge installed:
 

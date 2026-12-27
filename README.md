@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/cv-banner.svg" width="100%" alt="Kevin Cusnir multilingual professional CV banner with the Lirioth Teltanion creative identity, English, Spanish and Hebrew positioning, and the KC star LT signature" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/cv-banner.svg">
+    <img src="./assets/cv-banner-animated.svg" width="100%" alt="Kevin Cusnir multilingual professional CV banner with the Lirioth Teltanion creative identity, English, Spanish and Hebrew positioning, and the KC star LT signature" />
+  </picture>
 </p>
 
 # 📄 Kevin Cusnir — Multilingual Professional CV
@@ -32,8 +35,9 @@ ledgers are preserved rather than copied wholesale into an application.
 - [🇪🇸 Currículum en español](./CV_ES.md)
 - [🇮🇱 קורות חיים בעברית](./CV_HE.md)
 
-The shared static CV banner keeps all three versions visually consistent
-without animation, external dependencies or remotely hosted assets. The upload-ready
+The shared CV banner keeps all three versions visually consistent, with no
+external dependencies or remotely hosted assets. It moves gently, and visitors
+who prefer reduced motion get the static version. The upload-ready
 repository social card is available at
 [`assets/social/cv-social-preview.png`](./assets/social/cv-social-preview.png).
 
