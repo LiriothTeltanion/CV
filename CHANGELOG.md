@@ -5,6 +5,12 @@ All notable changes to Kevin Cusnir's multilingual CV are recorded here.
 ## Unreleased
 
 - 2026-12-21 09:27 Asia/Jerusalem · Show the [four project excerpts](applications/README.md#project-previews) beside the existing application files. The CV sources and PDFs are unchanged.
+### Fixed
+
+- 2026-12-30 · Portfolio links in the English README open the English page.
+- 2026-12-30 · Ivrit Sheli 2.14.0 (1,884 automated tests) and NovaFit 4.4.0 (161 tests)
+  replace the older figures in the three CVs and the README.
+
 ### Added
 
 - 2026-12-27 · An animated CV banner with the static one as its reduced-motion fallback.

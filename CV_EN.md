@@ -39,15 +39,15 @@ A live local-first React and TypeScript music museum that normalizes exports fro
 
 [Live product](https://liriothteltanion.github.io/NovaMusicLab/) · [Source](https://github.com/LiriothTeltanion/NovaMusicLab)
 
-### Ivrit Sheli 2.13.0
+### Ivrit Sheli 2.14.0
 
-A trilingual Hebrew-learning product with React, TypeScript, FastAPI, PostgreSQL, Alembic, Docker and Render. The published 2.13.0 source release documents **1,096 frontend + 434 backend = 1,530 automated tests** in its November 2, 2026 local verification ledger, with native Hebrew RTL UX. The hosted service is private-pilot staging, not production, and is manually redeployed. Google sign-in was manually verified on that deployment; live GitHub OAuth, PostgreSQL integration, native-speaker acceptance and the first-learner pilot remain separate verification gates. See the source test report for dated evidence and scope.
+A trilingual Hebrew-learning product with React, TypeScript, FastAPI, PostgreSQL, Alembic, Docker and Render. The published 2.14.0 source release documents **1,348 frontend + 536 backend = 1,884 automated tests** in its December 28, 2026 local verification ledger, with native Hebrew RTL UX. The hosted service is private-pilot staging, not production, and is manually redeployed. Google sign-in was manually verified on that deployment; live GitHub OAuth, PostgreSQL integration, native-speaker acceptance and the first-learner pilot remain separate verification gates. See the source test report for dated evidence and scope.
 
 [Staging demo](https://ivrit-sheli.onrender.com) · [Source](https://github.com/LiriothTeltanion/IvritSheli)
 
-### NovaFit 4.2.0
+### NovaFit 4.4.0
 
-A local-first Python, Tkinter and SQLite wellness intelligence studio with isolated profiles, explainable analytics, verified backups, 12 themes, EN/ES/HE support and a documented **124-test** baseline.
+A local-first Python, Tkinter and SQLite wellness intelligence studio with isolated profiles, explainable analytics, verified backups, 12 themes, EN/ES/HE support and a documented **161-test** baseline.
 
 [Live showcase](https://liriothteltanion.github.io/NovaFit/) · [Source](https://github.com/LiriothTeltanion/NovaFit)
 
