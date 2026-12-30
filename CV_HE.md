@@ -39,15 +39,15 @@ LinkedIn: [Kevin Cusnir](https://www.linkedin.com/in/kevin-cusnir-883173b4/)
 
 [מוצר חי](https://liriothteltanion.github.io/NovaMusicLab/) · [קוד מקור](https://github.com/LiriothTeltanion/NovaMusicLab)
 
-### Ivrit Sheli 2.13.0
+### Ivrit Sheli 2.14.0
 
-מוצר תלת־לשוני ללימוד עברית עם React, TypeScript, FastAPI, PostgreSQL, Alembic, Docker ו-Render. גרסת קוד המקור שפורסמה, 2.13.0, מתעדת **1,096 בדיקות Frontend + 434 בדיקות Backend = 1,530 בדיקות אוטומטיות** ביומן האימות המקומי מ־2 בנובמבר 2026, עם חוויית RTL טבעית בעברית. השירות המאוחסן הוא staging לפיילוט פרטי, לא production, ונפרס ידנית. כניסה עם Google אומתה ידנית בפריסה זו; GitHub OAuth חי, אינטגרציית PostgreSQL, אישור דוברי עברית והפיילוט עם הלומד הראשון נשארו שערי אימות נפרדים. דוח הבדיקות במאגר מפרט תאריכים והיקף.
+מוצר תלת־לשוני ללימוד עברית עם React, TypeScript, FastAPI, PostgreSQL, Alembic, Docker ו-Render. גרסת קוד המקור שפורסמה, 2.14.0, מתעדת **1,348 בדיקות Frontend + 536 בדיקות Backend = 1,884 בדיקות אוטומטיות** ביומן האימות המקומי מ־28 בדצמבר 2026, עם חוויית RTL טבעית בעברית. השירות המאוחסן הוא staging לפיילוט פרטי, לא production, ונפרס ידנית. כניסה עם Google אומתה ידנית בפריסה זו; GitHub OAuth חי, אינטגרציית PostgreSQL, אישור דוברי עברית והפיילוט עם הלומד הראשון נשארו שערי אימות נפרדים. דוח הבדיקות במאגר מפרט תאריכים והיקף.
 
 [הדגמת staging](https://ivrit-sheli.onrender.com) · [קוד מקור](https://github.com/LiriothTeltanion/IvritSheli)
 
-### NovaFit 4.2.0
+### NovaFit 4.4.0
 
-סטודיו local-first לאינטליגנציית רווחה ב-Python, Tkinter ו-SQLite, עם פרופילים מבודדים, אנליטיקה מוסברת, גיבויים מאומתים, 12 ערכות נושא, תמיכה ב-EN/ES/HE ובסיס מתועד של **124 בדיקות**.
+סטודיו local-first לאינטליגנציית רווחה ב-Python, Tkinter ו-SQLite, עם פרופילים מבודדים, אנליטיקה מוסברת, גיבויים מאומתים, 12 ערכות נושא, תמיכה ב-EN/ES/HE ובסיס מתועד של **161 בדיקות**.
 
 [הדגמה חיה](https://liriothteltanion.github.io/NovaFit/) · [קוד מקור](https://github.com/LiriothTeltanion/NovaFit)
 

@@ -29,7 +29,7 @@ All four have [editable sources and evidence boundaries](applications/README.md)
 The detailed Markdown background remains available below; its dated project
 ledgers are preserved rather than copied wholesale into an application.
 
-[🌐 Explore Kevin's online portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/)
+[🌐 Explore Kevin's online portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/)
 
 - [🇬🇧 English CV](./CV_EN.md)
 - [🇪🇸 Currículum en español](./CV_ES.md)
@@ -51,14 +51,14 @@ Captured from the public HTML editions on 21 December 2026. [Compare the four pr
 
 ## Online portfolio
 
-<a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/">
+<a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banners/portfolio-banner-static.svg" />
     <img src="./assets/banners/portfolio-banner-animated.svg" width="100%" alt="Open Kevin's online portfolio: applications, a 27-second reel and CVs in Spanish, English and Hebrew, built with OpenAI Codex" />
   </picture>
 </a>
 
-The [online portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/)
+The [online portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/)
 is Kevin's landing page for recruiters. It is available in
 [Spanish](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/),
 [English](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/) and
@@ -112,8 +112,8 @@ Kevin is a junior frontend and full-stack developer in Beersheba who builds Reac
 His current portfolio demonstrates:
 
 - 🎧 **Nova Music Lab** — a live local-first React and TypeScript music-data product;
-- 🇮🇱 **Ivrit Sheli 2.13.0** — a React, FastAPI and PostgreSQL product with a documented 1,530-test local baseline, native Hebrew RTL UX and a private-pilot staging deployment, not production;
-- 💙 **NovaFit 4.2.0** — a tested Python, Tkinter and SQLite desktop product;
+- 🇮🇱 **Ivrit Sheli 2.14.0** — a React, FastAPI and PostgreSQL product with a documented 1,884-test local baseline, native Hebrew RTL UX and a private-pilot staging deployment, not production;
+- 💙 **NovaFit 4.4.0** — a tested Python, Tkinter and SQLite desktop product;
 - 🤝 **Christopher Rodríguez Portfolio 1.4.0** — accessible bilingual client/collaboration work, live on GitHub Pages with a goal-based program finder and four online bootcamps;
 - 🌍 professional communication in Spanish, English and Hebrew.
 

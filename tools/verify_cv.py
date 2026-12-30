@@ -20,7 +20,7 @@ REQUIRED_COMMON = (
     "https://github.com/LiriothTeltanion",
     "https://www.linkedin.com/in/kevin-cusnir-883173b4/",
     "Nova Music Lab",
-    "NovaFit 4.2.0",
+    "NovaFit 4.4.0",
     "Christopher Rodríguez Portfolio",
     "Google",
     "2025–2026",
@@ -32,8 +32,8 @@ REQUIRED_COMMON = (
 STALE_IVRIT_MARKERS = ("127 automated tests", "127 pruebas", "127 בדיקות")
 IVRIT_HEADING = re.compile(r"Ivrit Sheli (\d+\.\d+\.\d+)")
 SUPERSEDED_IVRIT_VERSIONS = ("2.1.0", "2.2.0", "2.4.0")
-IVRIT_TEST_FIGURES = ("434",)
-IVRIT_FRONTEND_TOTALS = {"en": ("1,096", "1,530"), "es": ("1.096", "1.530"), "he": ("1,096", "1,530")}
+IVRIT_TEST_FIGURES = ("536",)
+IVRIT_FRONTEND_TOTALS = {"en": ("1,348", "1,884"), "es": ("1.348", "1.884"), "he": ("1,348", "1,884")}
 # A retired deployment in a CV is a 404 in front of a recruiter. The Singapore
 # service was deleted on 2026-09-13 and all three CVs kept pointing at it.
 RETIRED_DEPLOYMENTS = ("ivrit-sheli-staging.onrender.com", "railway.app")
