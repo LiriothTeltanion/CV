@@ -29,7 +29,7 @@ All four have [editable sources and evidence boundaries](applications/README.md)
 The detailed Markdown background remains available below; its dated project
 ledgers are preserved rather than copied wholesale into an application.
 
-[🌐 Kevin's online portfolio](https://kevincusnir.com/en/) · [Fullstack2026 coursework](https://kevincusnir.com/fullstack2026) · [Interactive demos](https://kevincusnir.com/fullstack2026/demos) · [Linktree](https://linktr.ee/kevincusnir)
+[🌐 Kevin's online portfolio](https://kevincusnir.com/en/) · [Fullstack2026 coursework](https://kevincusnir.com/fullstack2026) · [Interactive demos](https://kevincusnir.com/fullstack2026) · [Linktree](https://linktr.ee/kevincusnir)
 
 **[All projects](https://kevincusnir.com/links/) · [Proyectos](https://kevincusnir.com/es/links/) · [כל הפרויקטים](https://kevincusnir.com/he/links/)**
 
