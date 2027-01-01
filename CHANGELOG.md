@@ -13,6 +13,8 @@ All notable changes to Kevin Cusnir's multilingual CV are recorded here.
 
 ### Added
 
+- 2027-01-01 02:25 Asia/Jerusalem · Link the English, Spanish and Hebrew project
+  directories and Kevin's Linktree from the README. The CVs and PDFs are unchanged.
 - 2026-12-27 · An animated CV banner with the static one as its reduced-motion fallback.
 - An "Online portfolio" section in the README with five screenshots of the live
   portfolio (English, Spanish and Hebrew; light and dark; desktop and mobile),
