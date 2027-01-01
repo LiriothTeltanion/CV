@@ -2,7 +2,7 @@
 
 **Soporte técnico | Atención al usuario**
 
-Be’er Sheva, Israel | [kevincusnir@gmail.com](mailto:kevincusnir@gmail.com) | [GitHub](https://github.com/LiriothTeltanion) | [LinkedIn](https://www.linkedin.com/in/kevin-cusnir-883173b4/) | [Portafolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/)
+Be’er Sheva, Israel | [kevincusnir@gmail.com](mailto:kevincusnir@gmail.com) | [GitHub](https://github.com/LiriothTeltanion) | [LinkedIn](https://www.linkedin.com/in/kevin-cusnir-883173b4/) | [Portafolio](https://kevincusnir.com/es)
 
 Experiencia práctica en diagnóstico y reparación de computadoras, junto con atención al cliente en hotelería y asistencia personal. Explico problemas y soluciones en lenguaje claro. Busco una oportunidad de soporte o atención al usuario donde aportar criterio técnico, comunicación y aprendizaje continuo.
 
@@ -48,7 +48,7 @@ Acompañamiento a personas mayores y apoyo en sus rutinas diarias en Be’er She
 
 ## Formación
 
-Developers Institute, Israel · Desarrollo full-stack (JavaScript y Python) · 2025–2026. Estudios en curso.
+Developers Institute, Israel · Desarrollo full-stack (JavaScript y Python) · 2025–2026.
 
 ## Idiomas
 

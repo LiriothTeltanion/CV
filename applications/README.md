@@ -1,10 +1,10 @@
 # Application-ready CVs
 
-Version 1.3.0 · Updated 2026-12-21 · Kevin Cusnir.
+Version 1.3.0 · Updated 2027-01-01 · Kevin Cusnir.
 
 Four concise, one-page application documents complement the detailed background
-in the root Markdown CVs. They keep projects separate from employment and retain
-Developers Institute coursework as in progress.
+in the root Markdown CVs. They keep projects separate from employment and list
+Developers Institute coursework by date without claiming a diploma.
 
 | Purpose | PDF | Editable Markdown |
 |---|---|---|
@@ -24,11 +24,11 @@ These excerpts show how the same projects read in each public HTML edition on 21
 
 | Development and QA · English | Development and QA · Hebrew |
 | --- | --- |
-| [![English project descriptions with links to the source and the merged change](../assets/screenshots/applications-2026-12-21/projects-en.jpg)](pdf/kevin-cusnir-en.pdf) | [![Hebrew project descriptions laid out from right to left](../assets/screenshots/applications-2026-12-21/projects-he.jpg)](pdf/kevin-cusnir-he.pdf) |
+| [![English project descriptions with links to the source and the merged change](../assets/screenshots/applications-2027-01-01/projects-en.jpg)](pdf/kevin-cusnir-en.pdf) | [![Hebrew project descriptions laid out from right to left](../assets/screenshots/applications-2027-01-01/projects-he.jpg)](pdf/kevin-cusnir-he.pdf) |
 
 | Development and QA · Spanish | Technical support · Spanish |
 | --- | --- |
-| [![Spanish project descriptions with a keyboard navigation example](../assets/screenshots/applications-2026-12-21/projects-es.jpg)](pdf/kevin-cusnir-es.pdf) | [![Spanish support examples covering a hard-to-see button and backup checks](../assets/screenshots/applications-2026-12-21/projects-support-es.jpg)](pdf/kevin-cusnir-support-es.pdf) |
+| [![Spanish project descriptions with a keyboard navigation example](../assets/screenshots/applications-2027-01-01/projects-es.jpg)](pdf/kevin-cusnir-es.pdf) | [![Spanish support examples covering a hard-to-see button and backup checks](../assets/screenshots/applications-2027-01-01/projects-support-es.jpg)](pdf/kevin-cusnir-support-es.pdf) |
 
 ## Evidence boundaries
 

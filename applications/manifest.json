@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "updated": "2026-12-21",
+  "updated": "2027-01-01",
   "files": [
     {
       "variant": "general",
@@ -8,9 +8,9 @@
       "file": "pdf/kevin-cusnir-en.pdf",
       "html": "html/kevin-cusnir-en.html",
       "markdown": "markdown/kevin-cusnir-en.md",
-      "bytes": 78417,
-      "sha256": "31663fe93e66379a03eb4ae74c4d65039de0640c0eb9c8ca368f28c9793b7ffc",
-      "portfolio": "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/"
+      "bytes": 77915,
+      "sha256": "3fdcfa67034448903e6ae07ebfab65d7ff9aab042705f1307fa531f9ca4bbd2a",
+      "portfolio": "https://kevincusnir.com/en"
     },
     {
       "variant": "general",
@@ -18,9 +18,9 @@
       "file": "pdf/kevin-cusnir-es.pdf",
       "html": "html/kevin-cusnir-es.html",
       "markdown": "markdown/kevin-cusnir-es.md",
-      "bytes": 80912,
-      "sha256": "0d12cb66af0b2258eb66ea9d3c03b9f08ddbdecf7cd8fd2e76322286d68227a0",
-      "portfolio": "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/"
+      "bytes": 80404,
+      "sha256": "e3a5d21c9661ddf6a619fd893fca8365a67c794eddc1983fef951b37e7e8d381",
+      "portfolio": "https://kevincusnir.com/es"
     },
     {
       "variant": "general",
@@ -28,9 +28,9 @@
       "file": "pdf/kevin-cusnir-he.pdf",
       "html": "html/kevin-cusnir-he.html",
       "markdown": "markdown/kevin-cusnir-he.md",
-      "bytes": 82411,
-      "sha256": "6b1d984bbc2ae7ab74d2384bd9b74675869bba1e27097190e4da01b02d7f7f47",
-      "portfolio": "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/"
+      "bytes": 81900,
+      "sha256": "0b11fc2d0ab44a0710def7fd964924c7f3830f0141c9687d5ee9eb0b7096b084",
+      "portfolio": "https://kevincusnir.com/he"
     },
     {
       "variant": "support",
@@ -38,9 +38,9 @@
       "file": "pdf/kevin-cusnir-support-es.pdf",
       "html": "html/kevin-cusnir-support-es.html",
       "markdown": "markdown/kevin-cusnir-support-es.md",
-      "bytes": 78088,
-      "sha256": "baf6f27c13c0049f1f5e44afcefb71dc42422ddab4d789224f281fe6cd66cd14",
-      "portfolio": "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/"
+      "bytes": 77661,
+      "sha256": "f7b5cb3792e864aeb58a5bd7f36a2e7f8a6c3a29f3dff832c8ee9a63f840cce3",
+      "portfolio": "https://kevincusnir.com/es"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 **מפתח תוכנה ג׳וניור | QA**
 
-באר שבע, ישראל | [kevincusnir@gmail.com](mailto:kevincusnir@gmail.com) | [GitHub](https://github.com/LiriothTeltanion) | [LinkedIn](https://www.linkedin.com/in/kevin-cusnir-883173b4/) | [תיק עבודות](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/)
+באר שבע, ישראל | [kevincusnir@gmail.com](mailto:kevincusnir@gmail.com) | [GitHub](https://github.com/LiriothTeltanion) | [LinkedIn](https://www.linkedin.com/in/kevin-cusnir-883173b4/) | [תיק עבודות](https://kevincusnir.com/he)
 
 מפתח ג׳וניור ב-React, ב-TypeScript וב-Python, עם ניסיון מעשי בתיקון מחשבים. אני בונה יישומים רב־לשוניים ובודק תקלות באמצעות צעדי שחזור, בדיקות אוטומטיות ובדיקות מקלדת. מחפש תפקיד התחלתי בפיתוח או ב-QA, עם ביקורת קוד וחניכה.
 
@@ -54,7 +54,7 @@
 
 ## השכלה
 
-Developers Institute, ישראל · פיתוח Full-Stack ב-JavaScript וב-Python · 2025–2026. הלימודים בתהליך.
+Developers Institute, ישראל · פיתוח Full-Stack ב-JavaScript וב-Python · 2025–2026.
 
 ## שפות
 

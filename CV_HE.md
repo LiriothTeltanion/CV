@@ -16,7 +16,7 @@
 GitHub: [LiriothTeltanion](https://github.com/LiriothTeltanion)  
 LinkedIn: [Kevin Cusnir](https://www.linkedin.com/in/kevin-cusnir-883173b4/)
 
-תיק עבודות: [Kevin Cusnir](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/)
+תיק עבודות: [Kevin Cusnir](https://kevincusnir.com/he)
 
 ## תקציר מקצועי
 
@@ -60,9 +60,9 @@ LinkedIn: [Kevin Cusnir](https://www.linkedin.com/in/kevin-cusnir-883173b4/)
 ## השכלה
 
 **תוכנית פיתוח Full-Stack — Developers Institute, ישראל**  
-מסלול JavaScript ו-Python · 2025–2026 · **בתהליך**
+מסלול JavaScript ו-Python · 2025–2026
 
-הלימודים הנוכחיים כוללים Python, תכנות מונחה עצמים, SQL, JavaScript, React, Redux, Node.js, Express, JWT, TypeScript, Git/GitHub ופריסה. אין כאן טענה לסיום, לתעודת גמר או להסמכה.
+הלימודים כללו Python, תכנות מונחה עצמים, SQL, JavaScript, React, Redux, Node.js, Express, JWT, TypeScript, Git/GitHub ופריסה. אין כאן טענה לסיום, לתעודת גמר או להסמכה.
 
 ## ניסיון תעסוקתי
 

@@ -2,7 +2,7 @@
 
 **Junior Developer | Software QA**
 
-Be’er Sheva, Israel | [kevincusnir@gmail.com](mailto:kevincusnir@gmail.com) | [GitHub](https://github.com/LiriothTeltanion) | [LinkedIn](https://www.linkedin.com/in/kevin-cusnir-883173b4/) | [Portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/)
+Be’er Sheva, Israel | [kevincusnir@gmail.com](mailto:kevincusnir@gmail.com) | [GitHub](https://github.com/LiriothTeltanion) | [LinkedIn](https://www.linkedin.com/in/kevin-cusnir-883173b4/) | [Portfolio](https://kevincusnir.com/en)
 
 Junior React, TypeScript and Python developer with hands-on computer repair experience. I build multilingual applications and investigate defects through reproduction steps, automated tests and keyboard checks. Seeking a junior development or software QA role with code review and mentoring.
 
@@ -54,7 +54,7 @@ Assisted with diagnosis and repair of personal computers and mobile phones.
 
 ## Education
 
-Developers Institute, Israel · Full-stack development (JavaScript and Python) · 2025–2026. Coursework in progress.
+Developers Institute, Israel · Full-stack development (JavaScript and Python) · 2025–2026.
 
 ## Languages
 
