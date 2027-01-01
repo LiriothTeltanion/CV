@@ -132,7 +132,7 @@ function renderExperience(cv) {
 
 /** Self-contained print HTML for one CV variant and language. */
 function renderHtml(lang, cv, portfolio) {
-  const footerPath = lang === 'es' ? '/' : '/' + lang + '/';
+  const footerPath = '/' + lang;
   return [
     `<!doctype html><html lang="${lang}" dir="${cv.direction}">`,
     '<head><meta charset="utf-8">',
@@ -158,7 +158,7 @@ function renderHtml(lang, cv, portfolio) {
     '<footer>',
     `<span class="identity">${identity.name} / ${identity.creativeIdentity}</span>`,
     `<a class="ltr" href="${portfolio}">`,
-    `kevin-cv-online-20260710.kevincusnir.chatgpt.site${footerPath}</a>`,
+    `kevincusnir.com${footerPath}</a>`,
     '</footer></body></html>',
   ].join('');
 }
@@ -217,13 +217,7 @@ function renderMarkdown(cv, portfolio) {
 /** File name, HTML, Markdown and portfolio link for one variant and language. */
 function renderApplication(variant, lang, cv) {
   const file = `kevin-cusnir-${variant === 'general' ? '' : variant + '-'}${lang}`;
-  let languagePath = '';
-  if (lang === 'en') {
-    languagePath = 'en/';
-  } else if (lang === 'he') {
-    languagePath = 'he/';
-  }
-  const portfolio = identity.portfolio + languagePath;
+  const portfolio = identity.portfolio + lang;
   const html = renderHtml(lang, cv, portfolio);
   const md = renderMarkdown(cv, portfolio);
   return {file, html, md, lang, portfolio};

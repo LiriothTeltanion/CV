@@ -128,7 +128,7 @@ His current portfolio demonstrates:
 - **LinkedIn:** [Kevin Cusnir](https://www.linkedin.com/in/kevin-cusnir-883173b4/)
 - **Email:** [kevincusnir@gmail.com](mailto:kevincusnir@gmail.com)
 
-Public project claims are deliberately scoped to evidence visible in the linked repositories. Education remains **in progress**, and employment dates retain only the broad year ranges currently confirmed by Kevin.
+Public project claims are deliberately scoped to evidence visible in the linked repositories. Education lists dates without claiming a diploma, and employment dates retain only the broad year ranges currently confirmed by Kevin.
 
 ## Quality workflow
 

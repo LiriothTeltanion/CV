@@ -16,7 +16,7 @@ Correo: [kevincusnir@gmail.com](mailto:kevincusnir@gmail.com)
 GitHub: [LiriothTeltanion](https://github.com/LiriothTeltanion)  
 LinkedIn: [Kevin Cusnir](https://www.linkedin.com/in/kevin-cusnir-883173b4/)
 
-Portfolio: [Kevin Cusnir](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/)
+Portfolio: [Kevin Cusnir](https://kevincusnir.com/es)
 
 ## Perfil profesional
 
@@ -60,9 +60,9 @@ Portafolio bilingüe y accesible en React y TypeScript creado para un educador y
 ## Formación
 
 **Programa de Desarrollo Full-Stack — Developers Institute, Israel**  
-Ruta de JavaScript y Python · 2025–2026 · **En progreso**
+Ruta de JavaScript y Python · 2025–2026
 
-El programa actual incluye Python, programación orientada a objetos, SQL, JavaScript, React, Redux, Node.js, Express, JWT, TypeScript, Git/GitHub y despliegue. No se afirma finalización, graduación ni certificación.
+El programa incluyó Python, programación orientada a objetos, SQL, JavaScript, React, Redux, Node.js, Express, JWT, TypeScript, Git/GitHub y despliegue. No se afirma finalización, graduación ni certificación.
 
 ## Experiencia
 

@@ -13,7 +13,7 @@ CV_FILES = {
     "he": ROOT / "CV_HE.md",
 }
 REQUIRED_COMMON = (
-    "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/",
+    "https://kevincusnir.com/",
     "Kevin Cusnir",
     "Lirioth Teltanion",
     "kevincusnir@gmail.com",
@@ -131,9 +131,9 @@ def main() -> int:
 
     language_markers = {
         # Each language must preserve the documented staging verification boundaries.
-        "en": ("Junior Frontend & Full-Stack Developer", "In progress", "not claimed", "remain separate verification gates"),
-        "es": ("Frontend y Full-Stack Junior", "En progreso", "No se afirma", "siguen como verificaciones separadas"),
-        "he": ("Full-Stack ג׳וניור", "בתהליך", "אין כאן טענה", "נשארו שערי אימות נפרדים"),
+        "en": ("Junior Frontend & Full-Stack Developer", "https://kevincusnir.com/en", "not claimed", "remain separate verification gates"),
+        "es": ("Frontend y Full-Stack Junior", "https://kevincusnir.com/es", "No se afirma", "siguen como verificaciones separadas"),
+        "he": ("Full-Stack ג׳וניור", "https://kevincusnir.com/he", "אין כאן טענה", "נשארו שערי אימות נפרדים"),
     }
     for language, markers in language_markers.items():
         for marker in markers:
