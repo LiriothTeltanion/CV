@@ -9,7 +9,7 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/LiriothTeltanion/CV/verify-cv.yml?branch=main&label=CI&logo=githubactions&logoColor=white)](https://github.com/LiriothTeltanion/CV/actions/workflows/verify-cv.yml)
 [![Download the CV](https://img.shields.io/badge/CV-download%20PDF-0e7490?logo=readthedocs&logoColor=white)](applications/pdf/kevin-cusnir-en.pdf)
-[![Live](https://img.shields.io/badge/live-portfolio-0e7490?logo=googlechrome&logoColor=white)](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/)
+[![Live](https://img.shields.io/badge/live-portfolio-0e7490?logo=googlechrome&logoColor=white)](https://kevincusnir.com/en/)
 [![Repository size](https://img.shields.io/github/repo-size/LiriothTeltanion/CV?label=repo%20size&logo=github&color=7c3aed)](https://github.com/LiriothTeltanion/CV)
 [![Last commit](https://img.shields.io/github/last-commit/LiriothTeltanion/CV?logo=git&logoColor=white&color=ea580c)](https://github.com/LiriothTeltanion/CV/commits/main)
 ![Languages](https://img.shields.io/badge/languages-EN%20%C2%B7%20ES%20%C2%B7%20HE-be185d?logo=googletranslate&logoColor=white)
@@ -29,9 +29,9 @@ All four have [editable sources and evidence boundaries](applications/README.md)
 The detailed Markdown background remains available below; its dated project
 ledgers are preserved rather than copied wholesale into an application.
 
-[🌐 Kevin's online portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/) · [Linktree](https://linktr.ee/kevincusnir)
+[🌐 Kevin's online portfolio](https://kevincusnir.com/en/) · [Fullstack2026 coursework](https://kevincusnir.com/fullstack2026) · [Interactive demos](https://kevincusnir.com/fullstack2026/demos) · [Linktree](https://linktr.ee/kevincusnir)
 
-**[All projects](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/links/) · [Proyectos](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/es/links/) · [כל הפרויקטים](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/links/)**
+**[All projects](https://kevincusnir.com/links/) · [Proyectos](https://kevincusnir.com/es/links/) · [כל הפרויקטים](https://kevincusnir.com/he/links/)**
 
 - [🇬🇧 English CV](./CV_EN.md)
 - [🇪🇸 Currículum en español](./CV_ES.md)
@@ -53,18 +53,18 @@ Captured from the public HTML editions on 21 December 2026. [Compare the four pr
 
 ## Online portfolio
 
-<a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/">
+<a href="https://kevincusnir.com/en/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banners/portfolio-banner-static.svg" />
     <img src="./assets/banners/portfolio-banner-animated.svg" width="100%" alt="Open Kevin's online portfolio: applications, a 27-second reel and CVs in Spanish, English and Hebrew, built with OpenAI Codex" />
   </picture>
 </a>
 
-The [online portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/)
+The [online portfolio](https://kevincusnir.com/en/)
 is Kevin's landing page for recruiters. It is available in
-[Spanish](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/),
-[English](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/) and
-[Hebrew](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/) (right to
+[Spanish](https://kevincusnir.com/),
+[English](https://kevincusnir.com/en/) and
+[Hebrew](https://kevincusnir.com/he/) (right to
 left), with a dark and a light theme. It presents eight applications (five
 projects with public source code and three Windows tools), a 27-second reel,
 his experience and contact links, and offers the CVs as PDF downloads.

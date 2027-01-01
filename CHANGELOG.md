@@ -28,6 +28,8 @@ All notable changes to Kevin Cusnir's multilingual CV are recorded here.
 
 ### Changed
 
+- 2027-01-01 03:38 Asia/Jerusalem · Point README links to kevincusnir.com and add
+  the Fullstack2026 catalog and demos. The CVs and application files are unchanged.
 - 2026-12-21 · Updated all four application CVs to link the merged
   [Ivrit Sheli accessibility fix](https://github.com/LiriothTeltanion/IvritSheli/pull/117).
 
