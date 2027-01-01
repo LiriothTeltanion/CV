@@ -29,7 +29,9 @@ All four have [editable sources and evidence boundaries](applications/README.md)
 The detailed Markdown background remains available below; its dated project
 ledgers are preserved rather than copied wholesale into an application.
 
-[🌐 Explore Kevin's online portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/)
+[🌐 Kevin's online portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/) · [Linktree](https://linktr.ee/kevincusnir)
+
+**[All projects](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/links/) · [Proyectos](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/es/links/) · [כל הפרויקטים](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/links/)**
 
 - [🇬🇧 English CV](./CV_EN.md)
 - [🇪🇸 Currículum en español](./CV_ES.md)
