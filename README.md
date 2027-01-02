@@ -18,6 +18,8 @@ This repository is the canonical home for Kevin Cusnir's recruiter-facing CV in 
 
 ## Ready to apply
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/sections/languages-still.svg" /><img src="./assets/readme/sections/languages.svg" width="100%" alt="Three distinct document silhouettes marked EN, ES and HE; no personal CV text appears." /></picture>
+
 Concise, one-page versions for junior development and software QA:
 [English PDF](applications/pdf/kevin-cusnir-en.pdf),
 [PDF español](applications/pdf/kevin-cusnir-es.pdf),
@@ -109,6 +111,8 @@ wide. The tour above reuses the 2026-12-16 hero captures and adds these three.
 
 ## Recruiter overview
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/sections/portfolio-still.svg" /><img src="./assets/readme/sections/portfolio.svg" width="100%" alt="A code window, an interactive browser preview and a checked verification card; schematic artwork, not a live screenshot." /></picture>
+
 Kevin is a junior frontend and full-stack developer in Beersheba who builds React, TypeScript, Python and SQL products with accessible multilingual UX, transparent technical evidence and practical automation.
 
 His current portfolio demonstrates:
@@ -131,6 +135,8 @@ His current portfolio demonstrates:
 Public project claims are deliberately scoped to evidence visible in the linked repositories. Education lists dates without claiming a diploma, and employment dates retain only the broad year ranges currently confirmed by Kevin.
 
 ## Quality workflow
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/sections/verification-still.svg" /><img src="./assets/readme/sections/verification.svg" width="100%" alt="A neutral page is inspected by a magnifying glass and paired with a PDF and validation checks." /></picture>
 
 Run the local verifier before publishing a CV change:
 
