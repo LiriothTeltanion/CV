@@ -23,6 +23,8 @@ jobs:
         with:
           python-version: "3.13"
       - name: Verify synchronized recruiter evidence
-        run: python tools/verify_cv.py
+        run: |
+          python tools/verify_cv.py
+          python tools/verify_section_art.py
       - name: Verify application CV parity and reviewed PDF integrity
         run: python tools/verify_applications.py
